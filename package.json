@@ -1,0 +1,31 @@
+{
+  "name": "blankfactor-playwright-typescript",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright TypeScript automation framework",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "sdet"
+  ],
+  "author": "Farhod Elbekov",
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@cucumber/gherkin": "^27.0.0",
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.0.0"
+  }
+}
