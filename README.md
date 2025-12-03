@@ -42,24 +42,7 @@ blankfactor-playwright-typescript/
 ├── playwright.config.ts
 ├── package.json
 └── README.md
-```text
-blankfactor-playwright-typescript/
-├── pages/
-│   ├── HomePage.ts
-│   ├── RetirementPage.ts
-│   ├── ContactPage.ts
-│   └── LoginPage.ts              # SRS-based demo, not used against blankfactor.com
-├── tests/
-│   ├── ui/
-│   │   ├── blankfactor-nav.spec.ts   # Main E2E scenario
-│   │   └── login.spec.ts             # Skipped – SRS demo only
-│   └── api/
-│       └── api.spec.ts               # API testing examples
-├── features/                         # BDD/Gherkin feature files
-├── test-cases/                       # Manual test cases / SRS-based docs
-├── playwright.config.ts
-├── package.json
-└── README.md
+
 How to Run
 Prerequisites
 Node.js (v18 or later)
